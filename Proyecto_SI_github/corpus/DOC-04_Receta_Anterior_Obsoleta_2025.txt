@@ -1,0 +1,15 @@
+ID: DOC-04
+TITULO: Receta Médica Histórica (Sustituida en 2026)
+ESTADO: OBSOLETO
+VIGENCIA: 2025
+MEDICAMENTO: Clonazepam, Insulina
+SUSTITUIDO_POR: DOC-01 y DOC-02
+
+[AVISO DE DOCUMENTO OBSOLETO 2025]
+ATENCIÓN: Esta receta corresponde al periodo 2025 y fue oficialmente sustituida en 2026 por DOC-01 y DOC-02. No debe utilizarse como esquema vigente.
+
+[ESQUEMA HISTÓRICO DE 2025 - NO VIGENTE]
+En la prescripción anterior de 2025 se indicaba:
+- Clonazepam 1.0 mg dos veces al día (09:00 horas y 21:00 horas).
+- Insulina basal 16 unidades por la noche antes de cenar.
+Este esquema fue modificado y reemplazado en 2026 por Clonazepam 0.5 mg nocturno (DOC-01) e Insulina 10 unidades matutinas (DOC-02).
