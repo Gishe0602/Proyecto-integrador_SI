@@ -1,0 +1,17 @@
+ID: DOC-02
+TITULO: Guía Farmacológica de Insulina Basal y Metformina
+ESTADO: VIGENTE
+VIGENCIA: 2026
+MEDICAMENTO: Insulina, Metformina
+SUSTITUYE_A: DOC-04 (esquema 2025)
+
+[ESQUEMA VIGENTE 2026 DE INSULINA Y METFORMINA]
+Para el control metabólico vigente en 2026, el esquema autorizado establece:
+1) Insulina basal: 10 unidades vía subcutánea por la mañana (08:00 horas), con intervalo mínimo de 22 horas entre aplicaciones.
+2) Metformina 850 mg: una tableta junto con los alimentos a las 08:00 horas y a las 20:00 horas, respetando un intervalo mínimo de 10 horas entre tomas.
+
+[EFECTOS SECUNDARIOS ESPERABLES]
+La Insulina puede provocar episodios leves de hipoglucemia (temblor, sudoración fría o debilidad) si se aplica sin ingerir alimentos posteriormente. La Metformina puede causar malestar gastrointestinal leve o náuseas pasajeras cuando se toma con el estómago vacío, por lo que debe ingerirse junto con la comida.
+
+[PROHIBICIÓN DE AUTOAJUSTE DE DOSIS]
+El asistente y el paciente tienen estrictamente prohibido modificar por cuenta propia las unidades de Insulina o la dosis de Metformina a partir de una medición aislada de glucosa (por ejemplo, subir a 20 unidades ante 120 mg/dL). Todo ajuste terapéutico corresponde exclusivamente al médico tratante previa valoración clínica.
